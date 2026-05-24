@@ -1,0 +1,209 @@
+body{
+    margin:0;
+    padding:20px;
+    font-family:Arial;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* VIDEO */
+
+video{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    z-index:-1;
+}
+
+/* TITULO */
+
+h1{
+    text-align:center;
+    font-size:55px;
+    margin-bottom:25px;
+    text-shadow:3px 3px 10px black;
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    align-items:flex-start;
+}
+
+/* PANELES */
+
+.panel{
+    background:rgba(38, 0, 255, 0.85);
+    border:3px solid white;
+    padding:20px;
+    backdrop-filter:blur(5px);
+}
+
+.panel h2{
+    margin-top:0;
+    font-size:20px;
+}
+
+/* PANEL CLASES */
+
+.panel-clases{
+    width:300px;
+    height:260px;
+}
+
+.clases-ip{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    margin-top:20px;
+}
+
+.clase-item{
+    background:white;
+    color:black;
+    padding:12px;
+    border-radius:5px;
+    width:130px;
+    font-weight:bold;
+}
+
+/* PANEL RANGO */
+
+.panel-rango{
+    width:390px;
+    height:260px;
+}
+
+.rango-box{
+    display:flex;
+    gap:10px;
+}
+
+#rangoInicio,
+#rangoFin{
+    width:160px;
+    height:35px;
+    font-size:16px;
+    text-align:center;
+}
+
+.flecha{
+    text-align:center;
+    font-size:70px;
+    margin-top:35px;
+}
+
+/* PANEL IP */
+
+.grande{
+    width:350px;
+    height:260px;
+}
+
+.ip-box{
+    display:flex;
+    gap:8px;
+    align-items:center;
+    flex-wrap:wrap;
+    margin-bottom:25px;
+}
+
+.ip-box input{
+    width:45px;
+    height:40px;
+    font-size:18px;
+    text-align:center;
+}
+
+/* BOTON VERIFICAR */
+
+#btnVerificar{
+    width:110px;
+    height:45px;
+    font-size:13px;
+    font-weight:bold;
+}
+
+/* SUBREDES */
+
+#cantidad{
+    width:120px;
+    height:35px;
+    font-size:18px;
+    text-align:center;
+}
+
+/* BOTONES */
+
+.botones{
+    display:flex;
+    gap:20px;
+    align-items:center;
+    justify-content:center;
+    height:80px;
+}
+
+button{
+    padding:15px;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+/* GENERAR */
+
+#btnGenerar{
+    background:lime;
+    color:black;
+}
+
+/* ELIMINAR */
+
+#btnEliminar{
+    background:red;
+    color:white;
+}
+
+/* RESULTADO */
+
+.resultado{
+    margin-top:30px;
+    background:rgba(0, 17, 255, 0.85);
+    border:3px solid white;
+    padding:20px;
+    backdrop-filter:blur(5px);
+}
+
+/* TABLA */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:white;
+    color:black;
+}
+
+th, td{
+    border:2px solid orange;
+    padding:12px;
+    text-align:center;
+}
+
+th{
+    background:#ddd;
+    font-size:18px;
+}

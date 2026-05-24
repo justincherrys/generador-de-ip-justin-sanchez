@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Subredes</title>
+
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="icon" href="img/logo.ico" type="image/png">
+</head>
+<body>
+
+    <video autoplay muted loop>
+        <source src="img/fondo.mp4" type="video/mp4">
+    </video>
+
+    <h1>Generador de Subredes IP</h1>
+
+    <div class="contenedor">
+
+        <!-- CLASES -->
+        <div class="panel panel-clases">
+
+            <h2>Clase de IP</h2>
+
+            <div class="clases-ip">
+
+                <div class="clase-item">
+                    <input type="radio" name="clase" id="claseA">
+                    <label for="claseA">Clase A</label>
+                </div>
+
+                <div class="clase-item">
+                    <input type="radio" name="clase" id="claseB">
+                    <label for="claseB">Clase B</label>
+                </div>
+
+                <div class="clase-item">
+                    <input type="radio" name="clase" id="claseC">
+                    <label for="claseC">Clase C</label>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RANGO -->
+        <div class="panel panel-rango">
+
+            <h2>Rango de IP</h2>
+
+            <div class="rango-box">
+
+                <input type="text" id="rangoInicio" readonly>
+
+                <input type="text" id="rangoFin" readonly>
+
+            </div>
+
+            <div class="flecha">
+                →
+            </div>
+
+        </div>
+
+        <!-- IP -->
+        <div class="panel grande">
+
+            <h2>Ingrese la Dirección IP</h2>
+
+            <div class="ip-box">
+
+                <input type="number" id="ip1">
+                <input type="number" id="ip2">
+                <input type="number" id="ip3">
+                <input type="number" id="ip4">
+
+                <button id="btnVerificar">
+                    VERIFICAR IP
+                </button>
+
+            </div>
+
+            <h2>Cantidad de Subredes</h2>
+
+            <input type="number" id="cantidad">
+
+        </div>
+
+        <!-- BOTONES -->
+        <div class="panel botones">
+
+            <button id="btnGenerar">
+                GENERAR
+            </button>
+
+            <button id="btnEliminar">
+                ELIMINAR
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- RESULTADO -->
+
+    <div class="resultado">
+
+        <h2>RESULTADO</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>IP</th>
+                    <th>DIRECCION IP</th>
+                    <th>MASCARA</th>
+                    <th>PRIMERA IP</th>
+                    <th>ULTIMA IP</th>
+                    <th>BROADCAST</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="tablaResultado">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
